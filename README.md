@@ -2,7 +2,7 @@
 
 A small, free MCQ practice app for computer instructor and IT exams. Pick a topic, answer the questions, and read a short explanation after every answer. At the end you get your score and a list of the answers to revise.
 
-**Live demo:** https://govindsuthar.github.io/computer-quiz-practice/ (works after you turn on GitHub Pages)
+**Live demo:** https://govindsuthar.github.io/computer-quiz-practice/ 
 
 ## Features
 - Topics: Computer Fundamentals, Data Structures, Networking, DBMS, Operating System, Programming, Security
